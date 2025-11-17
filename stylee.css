@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;700&display=swap');
+
+body {
+    font-family: "Vazirmatn", sans-serif;
+    margin: 0;
+    background: #f7f7f7;
+    color: #222;
+    line-height: 1.8;
+}
+
+.header {
+    background: #005bea;
+    padding: 40px 0;
+    text-align: center;
+    color: #fff;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #005bea;
+}
+
+section {
+    background: #fff;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #0001;
+}
+
+.skills__list {
+    list-style: none;
+    padding: 0;
+}
+
+.skills__item {
+    background: #e8f0ff;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+.experience__item, .education__item, .projects__item {
+    margin-bottom: 20px;
+}
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 20px;
+    background: #ddd;
+    color: #333;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    section {
+        margin: 10px;
+    }
+
+    .header {
+        padding: 30px 10px;
+    }
+}
